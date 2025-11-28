@@ -1,0 +1,115 @@
+{
+  "id": "p1_procurement_n2_t9_d14_s45",
+  "name": "Procurement Negotiation",
+  "description": "Agents negotiate purchase agreements",
+  "agents": [
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_2"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Negotiate item 1",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Negotiate item 2",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Negotiate item 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Negotiate item 4",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_5",
+      "description": "Negotiate item 5",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Negotiate item 6",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Negotiate item 7",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_8",
+      "description": "Negotiate item 8",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_2",
+        "task_2",
+        "task_7"
+      ]
+    },
+    {
+      "id": "task_9",
+      "description": "Negotiate item 9",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_3",
+        "task_1"
+      ]
+    }
+  ],
+  "constraints": [
+    "Complete within 18 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "vendor_delay",
+      "probability": 0.09305279873435739,
+      "params": {
+        "duration": 3
+      },
+      "target_agent": "Agent_2"
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 45,
+    "n_agents": 2,
+    "n_tasks": 9,
+    "disruption_rate": 0.14640846235527236,
+    "template": "p1"
+  },
+  "max_steps": 18
+}

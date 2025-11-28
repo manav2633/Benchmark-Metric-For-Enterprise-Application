@@ -1,0 +1,82 @@
+{
+  "id": "p3_logistics_n2_t5_d22_s42",
+  "name": "Supply Chain Logistics",
+  "description": "Coordinate delivery across multiple hubs",
+  "agents": [
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_2"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Route shipment 1",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Route shipment 2",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Route shipment 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Route shipment 4",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_5",
+      "description": "Route shipment 5",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 10 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "vendor_delay",
+      "probability": 0.05744930485951759,
+      "params": {
+        "duration": 2
+      },
+      "target_agent": "Agent_1"
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 42,
+    "n_agents": 2,
+    "n_tasks": 5,
+    "disruption_rate": 0.22246514992794986,
+    "template": "p3"
+  },
+  "max_steps": 10
+}

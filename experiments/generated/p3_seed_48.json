@@ -1,0 +1,132 @@
+{
+  "id": "p3_logistics_n4_t9_d16_s48",
+  "name": "Supply Chain Logistics",
+  "description": "Coordinate delivery across multiple hubs",
+  "agents": [
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_2"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_3"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_4"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Route shipment 1",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Route shipment 2",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Route shipment 3",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Route shipment 4",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_5",
+      "description": "Route shipment 5",
+      "assigned_to": "Agent_4",
+      "dependencies": [
+        "task_1",
+        "task_4",
+        "task_2"
+      ]
+    },
+    {
+      "id": "task_6",
+      "description": "Route shipment 6",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Route shipment 7",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_8",
+      "description": "Route shipment 8",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_2"
+      ]
+    },
+    {
+      "id": "task_9",
+      "description": "Route shipment 9",
+      "assigned_to": "Agent_4",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 18 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "vehicle_breakdown",
+      "probability": 0.06415000427168811,
+      "params": {
+        "duration": 5
+      },
+      "target_agent": "Agent_3"
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 48,
+    "n_agents": 4,
+    "n_tasks": 9,
+    "disruption_rate": 0.16707157353657523,
+    "template": "p3"
+  },
+  "max_steps": 18
+}

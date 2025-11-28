@@ -1,0 +1,202 @@
+{
+  "id": "p3_logistics_n4_t18_d14_s45",
+  "name": "Supply Chain Logistics",
+  "description": "Coordinate delivery across multiple hubs",
+  "agents": [
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_2"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_3"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_4"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Route shipment 1",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Route shipment 2",
+      "assigned_to": "Agent_4",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Route shipment 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Route shipment 4",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_5",
+      "description": "Route shipment 5",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Route shipment 6",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Route shipment 7",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_8",
+      "description": "Route shipment 8",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_2",
+        "task_2",
+        "task_7"
+      ]
+    },
+    {
+      "id": "task_9",
+      "description": "Route shipment 9",
+      "assigned_to": "Agent_4",
+      "dependencies": [
+        "task_3",
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_10",
+      "description": "Route shipment 10",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_6",
+        "task_6"
+      ]
+    },
+    {
+      "id": "task_11",
+      "description": "Route shipment 11",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_12",
+      "description": "Route shipment 12",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_13",
+      "description": "Route shipment 13",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_14",
+      "description": "Route shipment 14",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_15",
+      "description": "Route shipment 15",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_16",
+      "description": "Route shipment 16",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_17",
+      "description": "Route shipment 17",
+      "assigned_to": "Agent_3",
+      "dependencies": [
+        "task_8"
+      ]
+    },
+    {
+      "id": "task_18",
+      "description": "Route shipment 18",
+      "assigned_to": "Agent_4",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 36 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "agent_unresponsive",
+      "probability": 0.12344607489168034,
+      "params": {
+        "duration": 4
+      },
+      "target_agent": "Agent_4"
+    },
+    {
+      "type": "vehicle_breakdown",
+      "probability": 0.1960895900716378,
+      "params": {
+        "duration": 5
+      },
+      "target_agent": "Agent_4"
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 45,
+    "n_agents": 4,
+    "n_tasks": 18,
+    "disruption_rate": 0.14640846235527236,
+    "template": "p3"
+  },
+  "max_steps": 36
+}

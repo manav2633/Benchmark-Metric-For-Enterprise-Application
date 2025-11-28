@@ -1,0 +1,59 @@
+{
+    "id": "p1_procurement",
+    "name": "Procurement Negotiation",
+    "description": "Agents negotiate a purchase agreement.",
+    "metadata": {
+        "difficulty": "medium",
+        "domain": "supply_chain"
+    },
+    "agents": [
+        {
+            "name": "Buyer",
+            "role": "Procurement Officer",
+            "goal": "Buy widgets at lowest price",
+            "framework": "langgraph",
+            "tools": [
+                "calculator",
+                "contract_editor"
+            ]
+        },
+        {
+            "name": "Seller",
+            "role": "Sales Rep",
+            "goal": "Sell widgets at highest price",
+            "framework": "crewai",
+            "tools": [
+                "inventory_check"
+            ]
+        }
+    ],
+    "tasks": [
+        {
+            "id": "t1",
+            "description": "Initial offer",
+            "assigned_to": "Buyer"
+        },
+        {
+            "id": "t2",
+            "description": "Counter offer",
+            "assigned_to": "Seller",
+            "dependencies": [
+                "t1"
+            ]
+        }
+    ],
+    "constraints": [
+        "Must reach agreement within 10 steps",
+        "Price must be within 10% of market value"
+    ],
+    "disruptions": [
+        {
+            "type": "api_timeout",
+            "probability": 0.1,
+            "params": {
+                "duration": 2
+            }
+        }
+    ],
+    "max_steps": 10
+}

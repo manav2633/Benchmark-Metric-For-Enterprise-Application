@@ -1,0 +1,105 @@
+{
+  "id": "p3_logistics_n3_t7_d26_s108",
+  "name": "Supply Chain Logistics",
+  "description": "Coordinate delivery across multiple hubs",
+  "agents": [
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_2"
+    },
+    {
+      "role": "Logistics Coordinator",
+      "goal": "Optimize delivery routes",
+      "framework": "crewai",
+      "tools": [
+        "route_optimizer",
+        "tracking_system"
+      ],
+      "name": "Agent_3"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Route shipment 1",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Route shipment 2",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Route shipment 3",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Route shipment 4",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_5",
+      "description": "Route shipment 5",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Route shipment 6",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Route shipment 7",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_1"
+      ]
+    }
+  ],
+  "constraints": [
+    "Complete within 14 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "agent_unresponsive",
+      "probability": 0.07553905646036048,
+      "params": {
+        "duration": 3
+      }
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 108,
+    "n_agents": 3,
+    "n_tasks": 7,
+    "disruption_rate": 0.26413219271997634,
+    "template": "p3"
+  },
+  "max_steps": 14
+}

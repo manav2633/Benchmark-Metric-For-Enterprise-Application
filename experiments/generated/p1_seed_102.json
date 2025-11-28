@@ -1,0 +1,93 @@
+{
+  "id": "p1_procurement_n1_t8_d5_s102",
+  "name": "Procurement Negotiation",
+  "description": "Agents negotiate purchase agreements",
+  "agents": [
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_1"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Negotiate item 1",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Negotiate item 2",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_3",
+      "description": "Negotiate item 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Negotiate item 4",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_5",
+      "description": "Negotiate item 5",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Negotiate item 6",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Negotiate item 7",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_6"
+      ]
+    },
+    {
+      "id": "task_8",
+      "description": "Negotiate item 8",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 16 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "agent_unresponsive",
+      "probability": 0.27459601331696093,
+      "params": {
+        "duration": 2
+      }
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 102,
+    "n_agents": 1,
+    "n_tasks": 8,
+    "disruption_rate": 0.05090574671570016,
+    "template": "p1"
+  },
+  "max_steps": 16
+}

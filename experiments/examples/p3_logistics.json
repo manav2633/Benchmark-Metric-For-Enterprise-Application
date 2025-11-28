@@ -1,0 +1,52 @@
+{
+    "id": "p3_logistics",
+    "name": "Supply Chain Logistics",
+    "description": "Coordinate delivery across multiple hubs.",
+    "metadata": {
+        "difficulty": "hard",
+        "domain": "logistics",
+        "agent_multiplier": 1
+    },
+    "agents": [
+        {
+            "name": "Coordinator",
+            "role": "Logistics Manager",
+            "goal": "Optimize route",
+            "framework": "crewai",
+            "tools": [
+                "route_optimizer"
+            ]
+        },
+        {
+            "name": "Driver",
+            "role": "Truck Driver",
+            "goal": "Deliver on time",
+            "framework": "custom"
+        }
+    ],
+    "tasks": [
+        {
+            "id": "t1",
+            "description": "Plan route",
+            "assigned_to": "Coordinator"
+        },
+        {
+            "id": "t2",
+            "description": "Execute delivery",
+            "assigned_to": "Driver",
+            "dependencies": [
+                "t1"
+            ]
+        }
+    ],
+    "disruptions": [
+        {
+            "type": "traffic_delay",
+            "probability": 0.3,
+            "params": {
+                "delay_factor": 1.5
+            }
+        }
+    ],
+    "max_steps": 20
+}

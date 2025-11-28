@@ -1,0 +1,89 @@
+{
+  "id": "p1_procurement_n3_t4_d0_s42",
+  "name": "Procurement Negotiation",
+  "description": "Agents negotiate purchase agreements",
+  "agents": [
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_2"
+    },
+    {
+      "role": "Procurement Officer",
+      "goal": "Optimize procurement terms",
+      "framework": "custom",
+      "tools": [
+        "calculator",
+        "contract_editor"
+      ],
+      "name": "Agent_3"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Negotiate item 1",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Negotiate item 2",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_3",
+      "description": "Negotiate item 3",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_4",
+      "description": "Negotiate item 4",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 8 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "vendor_delay",
+      "probability": 0.07342380996539812,
+      "params": {
+        "duration": 2
+      }
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 42,
+    "n_agents": 3,
+    "n_tasks": 4,
+    "disruption_rate": 0.007503226566800081,
+    "template": "p1"
+  },
+  "max_steps": 8
+}

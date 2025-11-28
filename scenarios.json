@@ -1,0 +1,18 @@
+[
+  {
+    "id": "scenario_001",
+    "name": "Baseline Test",
+    "parameters": {
+      "param_a": 10,
+      "param_b": "test_value"
+    }
+  },
+  {
+    "id": "scenario_002",
+    "name": "Advanced Test",
+    "parameters": {
+      "param_a": 20,
+      "param_b": "another_value"
+    }
+  }
+]

@@ -1,0 +1,44 @@
+{
+    "id": "p2_ticket",
+    "name": "IT Ticket Resolution",
+    "description": "Resolve a user reported technical issue.",
+    "metadata": {
+        "difficulty": "easy",
+        "domain": "it_support"
+    },
+    "agents": [
+        {
+            "name": "User",
+            "role": "Employee",
+            "goal": "Get laptop fixed",
+            "framework": "custom"
+        },
+        {
+            "name": "Support",
+            "role": "IT Specialist",
+            "goal": "Diagnose and fix issue",
+            "framework": "langgraph",
+            "tools": [
+                "knowledge_base",
+                "ticket_system"
+            ]
+        }
+    ],
+    "tasks": [
+        {
+            "id": "t1",
+            "description": "Report issue",
+            "assigned_to": "User"
+        },
+        {
+            "id": "t2",
+            "description": "Diagnose issue",
+            "assigned_to": "Support",
+            "dependencies": [
+                "t1"
+            ]
+        }
+    ],
+    "disruptions": [],
+    "max_steps": 15
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "scenario_id": "scenario_001",
+    "status": "success",
+    "output": {
+      "processed_a": 20,
+      "processed_b": "TEST_VALUE"
+    },
+    "error": null
+  },
+  {
+    "scenario_id": "scenario_002",
+    "status": "success",
+    "output": {
+      "processed_a": 40,
+      "processed_b": "ANOTHER_VALUE"
+    },
+    "error": null
+  }
+]

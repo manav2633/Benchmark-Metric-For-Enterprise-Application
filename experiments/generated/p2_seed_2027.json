@@ -1,0 +1,202 @@
+{
+  "id": "p2_ticket_n2_t24_d2_s2027",
+  "name": "IT Ticket Resolution",
+  "description": "Resolve user technical issues",
+  "agents": [
+    {
+      "role": "IT Support",
+      "goal": "Resolve tickets efficiently",
+      "framework": "langgraph",
+      "tools": [
+        "knowledge_base",
+        "ticket_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "IT Support",
+      "goal": "Resolve tickets efficiently",
+      "framework": "langgraph",
+      "tools": [
+        "knowledge_base",
+        "ticket_system"
+      ],
+      "name": "Agent_2"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Handle ticket 1",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Handle ticket 2",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_3",
+      "description": "Handle ticket 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Handle ticket 4",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_5",
+      "description": "Handle ticket 5",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Handle ticket 6",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Handle ticket 7",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_8",
+      "description": "Handle ticket 8",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_9",
+      "description": "Handle ticket 9",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_10",
+      "description": "Handle ticket 10",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_6",
+        "task_4"
+      ]
+    },
+    {
+      "id": "task_11",
+      "description": "Handle ticket 11",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_12",
+      "description": "Handle ticket 12",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_13",
+      "description": "Handle ticket 13",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_14",
+      "description": "Handle ticket 14",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_15",
+      "description": "Handle ticket 15",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_16",
+      "description": "Handle ticket 16",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_17",
+      "description": "Handle ticket 17",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_18",
+      "description": "Handle ticket 18",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_19",
+      "description": "Handle ticket 19",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_20",
+      "description": "Handle ticket 20",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_21",
+      "description": "Handle ticket 21",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_22",
+      "description": "Handle ticket 22",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_23",
+      "description": "Handle ticket 23",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_24",
+      "description": "Handle ticket 24",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_7"
+      ]
+    }
+  ],
+  "constraints": [
+    "Complete within 48 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "vendor_delay",
+      "probability": 0.07902312074408653,
+      "params": {
+        "duration": 5
+      }
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 2027,
+    "n_agents": 2,
+    "n_tasks": 24,
+    "disruption_rate": 0.02387418824485943,
+    "template": "p2"
+  },
+  "max_steps": 48
+}

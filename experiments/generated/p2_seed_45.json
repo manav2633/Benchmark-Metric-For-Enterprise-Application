@@ -1,0 +1,229 @@
+{
+  "id": "p2_ticket_n3_t23_d14_s45",
+  "name": "IT Ticket Resolution",
+  "description": "Resolve user technical issues",
+  "agents": [
+    {
+      "role": "IT Support",
+      "goal": "Resolve tickets efficiently",
+      "framework": "langgraph",
+      "tools": [
+        "knowledge_base",
+        "ticket_system"
+      ],
+      "name": "Agent_1"
+    },
+    {
+      "role": "IT Support",
+      "goal": "Resolve tickets efficiently",
+      "framework": "langgraph",
+      "tools": [
+        "knowledge_base",
+        "ticket_system"
+      ],
+      "name": "Agent_2"
+    },
+    {
+      "role": "IT Support",
+      "goal": "Resolve tickets efficiently",
+      "framework": "langgraph",
+      "tools": [
+        "knowledge_base",
+        "ticket_system"
+      ],
+      "name": "Agent_3"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_1",
+      "description": "Handle ticket 1",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_2",
+      "description": "Handle ticket 2",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_3",
+      "description": "Handle ticket 3",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_4",
+      "description": "Handle ticket 4",
+      "assigned_to": "Agent_1",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_5",
+      "description": "Handle ticket 5",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_6",
+      "description": "Handle ticket 6",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_7",
+      "description": "Handle ticket 7",
+      "assigned_to": "Agent_3",
+      "dependencies": [
+        "task_1",
+        "task_2",
+        "task_3"
+      ]
+    },
+    {
+      "id": "task_8",
+      "description": "Handle ticket 8",
+      "assigned_to": "Agent_3",
+      "dependencies": [
+        "task_4",
+        "task_1",
+        "task_5"
+      ]
+    },
+    {
+      "id": "task_9",
+      "description": "Handle ticket 9",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_10",
+      "description": "Handle ticket 10",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_11",
+      "description": "Handle ticket 11",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_12",
+      "description": "Handle ticket 12",
+      "assigned_to": "Agent_2",
+      "dependencies": [
+        "task_1"
+      ]
+    },
+    {
+      "id": "task_13",
+      "description": "Handle ticket 13",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_14",
+      "description": "Handle ticket 14",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_15",
+      "description": "Handle ticket 15",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_16",
+      "description": "Handle ticket 16",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_17",
+      "description": "Handle ticket 17",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_18",
+      "description": "Handle ticket 18",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_19",
+      "description": "Handle ticket 19",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_20",
+      "description": "Handle ticket 20",
+      "assigned_to": "Agent_2",
+      "dependencies": []
+    },
+    {
+      "id": "task_21",
+      "description": "Handle ticket 21",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    },
+    {
+      "id": "task_22",
+      "description": "Handle ticket 22",
+      "assigned_to": "Agent_3",
+      "dependencies": []
+    },
+    {
+      "id": "task_23",
+      "description": "Handle ticket 23",
+      "assigned_to": "Agent_1",
+      "dependencies": []
+    }
+  ],
+  "constraints": [
+    "Complete within 46 steps",
+    "Maintain coordination efficiency > 0.8"
+  ],
+  "disruptions": [
+    {
+      "type": "agent_unresponsive",
+      "probability": 0.12344607489168034,
+      "params": {
+        "duration": 4
+      },
+      "target_agent": "Agent_2"
+    },
+    {
+      "type": "vehicle_breakdown",
+      "probability": 0.1960895900716378,
+      "params": {
+        "duration": 5
+      },
+      "target_agent": "Agent_2"
+    },
+    {
+      "type": "vendor_delay",
+      "probability": 0.27063099316351075,
+      "params": {
+        "duration": 5
+      }
+    }
+  ],
+  "metadata": {
+    "generated": true,
+    "seed": 45,
+    "n_agents": 3,
+    "n_tasks": 23,
+    "disruption_rate": 0.14640846235527236,
+    "template": "p2"
+  },
+  "max_steps": 46
+}
